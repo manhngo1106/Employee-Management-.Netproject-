@@ -1,0 +1,821 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\adminviews\\salaryview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\adminviews\\salaryview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\headeradmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\headeradmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\headeremployee.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\headeremployee.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\loginscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\loginscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\images\\05hpikbesteam.pngsw800.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\images\\05hpikbesteam.pngsw800.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6337E6D-46BF-4EED-920D-872CDDA44F63}|DataAccessObjects\\DataAccessObjects.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\dataaccessobjects\\accountdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6337E6D-46BF-4EED-920D-872CDDA44F63}|DataAccessObjects\\DataAccessObjects.csproj|solutionrelative:dataaccessobjects\\accountdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\adminviews\\notificationmanagement.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\adminviews\\notificationmanagement.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\adminviews\\notificationmanagement.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\adminviews\\notificationmanagement.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\adminviews\\positionmanagement.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\adminviews\\positionmanagement.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\adminviews\\positionmanagement.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\adminviews\\positionmanagement.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\adminviews\\admindashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\adminviews\\admindashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\adminviews\\accountmanagement.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\adminviews\\accountmanagement.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{221B6692-6DCF-41CC-AD18-A7C634F1A4AB}|Repositories\\Repositories.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\repositories\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{221B6692-6DCF-41CC-AD18-A7C634F1A4AB}|Repositories\\Repositories.csproj|solutionrelative:repositories\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D774500C-79E2-45B4-8AB1-1C5A4B414122}|BusinessObjects\\BusinessObjects.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\businessobjects\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D774500C-79E2-45B4-8AB1-1C5A4B414122}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{221B6692-6DCF-41CC-AD18-A7C634F1A4AB}|Repositories\\Repositories.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\repositories\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{221B6692-6DCF-41CC-AD18-A7C634F1A4AB}|Repositories\\Repositories.csproj|solutionrelative:repositories\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{221B6692-6DCF-41CC-AD18-A7C634F1A4AB}|Repositories\\Repositories.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\repositories\\iattendancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{221B6692-6DCF-41CC-AD18-A7C634F1A4AB}|Repositories\\Repositories.csproj|solutionrelative:repositories\\iattendancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\converter\\newnotificationbackgroundconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\converter\\newnotificationbackgroundconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\adminviews\\accountmanagement.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\adminviews\\accountmanagement.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\adminviews\\leaverequestview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\adminviews\\leaverequestview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\adminviews\\employeewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\adminviews\\employeewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\adminviews\\departmentmanagement.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\adminviews\\departmentmanagement.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\adminviews\\attendanceview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\adminviews\\attendanceview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{221B6692-6DCF-41CC-AD18-A7C634F1A4AB}|Repositories\\Repositories.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{221B6692-6DCF-41CC-AD18-A7C634F1A4AB}|Repositories\\Repositories.csproj|solutionrelative:repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{221B6692-6DCF-41CC-AD18-A7C634F1A4AB}|Repositories\\Repositories.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\repositories\\attendancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{221B6692-6DCF-41CC-AD18-A7C634F1A4AB}|Repositories\\Repositories.csproj|solutionrelative:repositories\\attendancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\employeeview\\editprofilewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\employeeview\\editprofilewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\employeeview\\homeemployee.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\employeeview\\homeemployee.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\employeeview\\takeattendance.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\employeeview\\takeattendance.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\employeeview\\attendanceform.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\employeeview\\attendanceform.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\employeeview\\attendanceform.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\employeeview\\attendanceform.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{221B6692-6DCF-41CC-AD18-A7C634F1A4AB}|Repositories\\Repositories.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\repositories\\leaverequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{221B6692-6DCF-41CC-AD18-A7C634F1A4AB}|Repositories\\Repositories.csproj|solutionrelative:repositories\\leaverequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{221B6692-6DCF-41CC-AD18-A7C634F1A4AB}|Repositories\\Repositories.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\repositories\\ileaverequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{221B6692-6DCF-41CC-AD18-A7C634F1A4AB}|Repositories\\Repositories.csproj|solutionrelative:repositories\\ileaverequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6337E6D-46BF-4EED-920D-872CDDA44F63}|DataAccessObjects\\DataAccessObjects.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\dataaccessobjects\\positiondao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6337E6D-46BF-4EED-920D-872CDDA44F63}|DataAccessObjects\\DataAccessObjects.csproj|solutionrelative:dataaccessobjects\\positiondao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6337E6D-46BF-4EED-920D-872CDDA44F63}|DataAccessObjects\\DataAccessObjects.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\dataaccessobjects\\salarydao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6337E6D-46BF-4EED-920D-872CDDA44F63}|DataAccessObjects\\DataAccessObjects.csproj|solutionrelative:dataaccessobjects\\salarydao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6337E6D-46BF-4EED-920D-872CDDA44F63}|DataAccessObjects\\DataAccessObjects.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\dataaccessobjects\\notificationdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6337E6D-46BF-4EED-920D-872CDDA44F63}|DataAccessObjects\\DataAccessObjects.csproj|solutionrelative:dataaccessobjects\\notificationdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6337E6D-46BF-4EED-920D-872CDDA44F63}|DataAccessObjects\\DataAccessObjects.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\dataaccessobjects\\leaverequestdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6337E6D-46BF-4EED-920D-872CDDA44F63}|DataAccessObjects\\DataAccessObjects.csproj|solutionrelative:dataaccessobjects\\leaverequestdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D774500C-79E2-45B4-8AB1-1C5A4B414122}|BusinessObjects\\BusinessObjects.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\businessobjects\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D774500C-79E2-45B4-8AB1-1C5A4B414122}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\adminviews\\departmentmanagement.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\adminviews\\departmentmanagement.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\adminviews\\attendanceview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\adminviews\\attendanceview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\adminviews\\admindashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\adminviews\\admindashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\loginscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\loginscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\adminviews\\employeewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\adminviews\\employeewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\employeeview\\takeattendance.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\employeeview\\takeattendance.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\employeeview\\homeemployee.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\employeeview\\homeemployee.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6337E6D-46BF-4EED-920D-872CDDA44F63}|DataAccessObjects\\DataAccessObjects.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\dataaccessobjects\\attendancedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6337E6D-46BF-4EED-920D-872CDDA44F63}|DataAccessObjects\\DataAccessObjects.csproj|solutionrelative:dataaccessobjects\\attendancedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D774500C-79E2-45B4-8AB1-1C5A4B414122}|BusinessObjects\\BusinessObjects.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\businessobjects\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D774500C-79E2-45B4-8AB1-1C5A4B414122}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\employeeview\\editprofilewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\employeeview\\editprofilewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\wpfapp\\adminviews\\salaryview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517D56B5-939A-495B-8C43-089B7D3489A9}|WPFApp\\WPFApp.csproj|solutionrelative:wpfapp\\adminviews\\salaryview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{221B6692-6DCF-41CC-AD18-A7C634F1A4AB}|Repositories\\Repositories.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\repositories\\salaryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{221B6692-6DCF-41CC-AD18-A7C634F1A4AB}|Repositories\\Repositories.csproj|solutionrelative:repositories\\salaryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6337E6D-46BF-4EED-920D-872CDDA44F63}|DataAccessObjects\\DataAccessObjects.csproj|c:\\users\\hi\\documents\\fpt\\prn212\\prn212_g2_hrms\\prn212_g2_hrms\\prn212_g2_hrms\\dataaccessobjects\\employeedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6337E6D-46BF-4EED-920D-872CDDA44F63}|DataAccessObjects\\DataAccessObjects.csproj|solutionrelative:dataaccessobjects\\employeedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "05HpIkbEsTeaM.pngsw800.jpg - Bitmap [800x800, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\Images\\05HpIkbEsTeaM.pngsw800.jpg",
+              "RelativeDocumentMoniker": "WPFApp\\Images\\05HpIkbEsTeaM.pngsw800.jpg",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\Images\\05HpIkbEsTeaM.pngsw800.jpg - Bitmap [800x800, 24 bit, JPG]",
+              "RelativeToolTip": "WPFApp\\Images\\05HpIkbEsTeaM.pngsw800.jpg - Bitmap [800x800, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-03-29T00:53:05.987Z",
+              "EditorCaption": " - Bitmap [800x800, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HeaderAdmin.xaml",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\HeaderAdmin.xaml",
+              "RelativeDocumentMoniker": "WPFApp\\HeaderAdmin.xaml",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\HeaderAdmin.xaml",
+              "RelativeToolTip": "WPFApp\\HeaderAdmin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-29T00:49:13.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HeaderEmployee.xaml",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\HeaderEmployee.xaml",
+              "RelativeDocumentMoniker": "WPFApp\\HeaderEmployee.xaml",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\HeaderEmployee.xaml",
+              "RelativeToolTip": "WPFApp\\HeaderEmployee.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-29T00:49:01.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginScreen.xaml",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\LoginScreen.xaml",
+              "RelativeDocumentMoniker": "WPFApp\\LoginScreen.xaml",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\LoginScreen.xaml",
+              "RelativeToolTip": "WPFApp\\LoginScreen.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T17:18:50.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AccountManagement.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\AccountManagement.xaml.cs",
+              "RelativeDocumentMoniker": "WPFApp\\AdminViews\\AccountManagement.xaml.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\AccountManagement.xaml.cs",
+              "RelativeToolTip": "WPFApp\\AdminViews\\AccountManagement.xaml.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAgwN4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T16:27:36.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PositionManagement.xaml",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\PositionManagement.xaml",
+              "RelativeDocumentMoniker": "WPFApp\\AdminViews\\PositionManagement.xaml",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\PositionManagement.xaml",
+              "RelativeToolTip": "WPFApp\\AdminViews\\PositionManagement.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-28T18:06:20.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SalaryView.xaml",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\SalaryView.xaml",
+              "RelativeDocumentMoniker": "WPFApp\\AdminViews\\SalaryView.xaml",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\SalaryView.xaml",
+              "RelativeToolTip": "WPFApp\\AdminViews\\SalaryView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T17:50:30.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WPFApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\MainWindow.xaml",
+              "RelativeToolTip": "WPFApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-29T00:55:43.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\DataAccessObjects\\AccountDAO.cs",
+              "RelativeDocumentMoniker": "DataAccessObjects\\AccountDAO.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\DataAccessObjects\\AccountDAO.cs",
+              "RelativeToolTip": "DataAccessObjects\\AccountDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T16:53:18.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PositionManagement.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\PositionManagement.xaml.cs",
+              "RelativeDocumentMoniker": "WPFApp\\AdminViews\\PositionManagement.xaml.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\PositionManagement.xaml.cs",
+              "RelativeToolTip": "WPFApp\\AdminViews\\PositionManagement.xaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAEgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T18:06:30.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\Repositories\\AccountRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\AccountRepository.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\Repositories\\AccountRepository.cs",
+              "RelativeToolTip": "Repositories\\AccountRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwCgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T16:26:48.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NotificationManagement.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\NotificationManagement.xaml.cs",
+              "RelativeDocumentMoniker": "WPFApp\\AdminViews\\NotificationManagement.xaml.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\NotificationManagement.xaml.cs",
+              "RelativeToolTip": "WPFApp\\AdminViews\\NotificationManagement.xaml.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowIYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T18:09:08.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NotificationManagement.xaml",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\NotificationManagement.xaml",
+              "RelativeDocumentMoniker": "WPFApp\\AdminViews\\NotificationManagement.xaml",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\NotificationManagement.xaml",
+              "RelativeToolTip": "WPFApp\\AdminViews\\NotificationManagement.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-28T16:38:47.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IAccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\Repositories\\IAccountRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IAccountRepository.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\Repositories\\IAccountRepository.cs",
+              "RelativeToolTip": "Repositories\\IAccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T16:52:38.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminDashboard.xaml",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\AdminDashboard.xaml",
+              "RelativeDocumentMoniker": "WPFApp\\AdminViews\\AdminDashboard.xaml",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\AdminDashboard.xaml",
+              "RelativeToolTip": "WPFApp\\AdminViews\\AdminDashboard.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T17:26:51.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NewNotificationBackgroundConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\Converter\\NewNotificationBackgroundConverter.cs",
+              "RelativeDocumentMoniker": "WPFApp\\Converter\\NewNotificationBackgroundConverter.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\Converter\\NewNotificationBackgroundConverter.cs",
+              "RelativeToolTip": "WPFApp\\Converter\\NewNotificationBackgroundConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T16:32:14.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AccountManagement.xaml",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\AccountManagement.xaml",
+              "RelativeDocumentMoniker": "WPFApp\\AdminViews\\AccountManagement.xaml",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\AccountManagement.xaml",
+              "RelativeToolTip": "WPFApp\\AdminViews\\AccountManagement.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T17:17:03.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IAttendanceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\Repositories\\IAttendanceRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IAttendanceRepository.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\Repositories\\IAttendanceRepository.cs",
+              "RelativeToolTip": "Repositories\\IAttendanceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T18:30:31.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\BusinessObjects\\Account.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\Account.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\BusinessObjects\\Account.cs",
+              "RelativeToolTip": "BusinessObjects\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T01:13:50.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LeaveRequestView.xaml",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\LeaveRequestView.xaml",
+              "RelativeDocumentMoniker": "WPFApp\\AdminViews\\LeaveRequestView.xaml",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\LeaveRequestView.xaml",
+              "RelativeToolTip": "WPFApp\\AdminViews\\LeaveRequestView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T18:26:50.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EmployeeWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\EmployeeWindow.xaml",
+              "RelativeDocumentMoniker": "WPFApp\\AdminViews\\EmployeeWindow.xaml",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\EmployeeWindow.xaml",
+              "RelativeToolTip": "WPFApp\\AdminViews\\EmployeeWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T17:21:31.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DepartmentManagement.xaml",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\DepartmentManagement.xaml",
+              "RelativeDocumentMoniker": "WPFApp\\AdminViews\\DepartmentManagement.xaml",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\DepartmentManagement.xaml",
+              "RelativeToolTip": "WPFApp\\AdminViews\\DepartmentManagement.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-28T16:38:42.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AttendanceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\Repositories\\AttendanceRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\AttendanceRepository.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\Repositories\\AttendanceRepository.cs",
+              "RelativeToolTip": "Repositories\\AttendanceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T18:30:27.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AttendanceView.xaml",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\AttendanceView.xaml",
+              "RelativeDocumentMoniker": "WPFApp\\AdminViews\\AttendanceView.xaml",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\AttendanceView.xaml",
+              "RelativeToolTip": "WPFApp\\AdminViews\\AttendanceView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T18:26:59.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "HomeEmployee.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\EmployeeView\\HomeEmployee.xaml.cs",
+              "RelativeDocumentMoniker": "WPFApp\\EmployeeView\\HomeEmployee.xaml.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\EmployeeView\\HomeEmployee.xaml.cs",
+              "RelativeToolTip": "WPFApp\\EmployeeView\\HomeEmployee.xaml.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwDcAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T16:52:15.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SalaryDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\DataAccessObjects\\SalaryDAO.cs",
+              "RelativeDocumentMoniker": "DataAccessObjects\\SalaryDAO.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\DataAccessObjects\\SalaryDAO.cs",
+              "RelativeToolTip": "DataAccessObjects\\SalaryDAO.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T17:50:07.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TakeAttendance.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\EmployeeView\\TakeAttendance.xaml.cs",
+              "RelativeDocumentMoniker": "WPFApp\\EmployeeView\\TakeAttendance.xaml.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\EmployeeView\\TakeAttendance.xaml.cs",
+              "RelativeToolTip": "WPFApp\\EmployeeView\\TakeAttendance.xaml.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwEUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T18:27:21.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "LeaveRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\BusinessObjects\\LeaveRequest.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\LeaveRequest.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\BusinessObjects\\LeaveRequest.cs",
+              "RelativeToolTip": "BusinessObjects\\LeaveRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T01:41:29.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "NotificationDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\DataAccessObjects\\NotificationDAO.cs",
+              "RelativeDocumentMoniker": "DataAccessObjects\\NotificationDAO.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\DataAccessObjects\\NotificationDAO.cs",
+              "RelativeToolTip": "DataAccessObjects\\NotificationDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T01:41:45.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\Repositories\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\Repositories\\EmployeeRepository.cs",
+              "RelativeToolTip": "Repositories\\EmployeeRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T17:09:04.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "PositionDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\DataAccessObjects\\PositionDAO.cs",
+              "RelativeDocumentMoniker": "DataAccessObjects\\PositionDAO.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\DataAccessObjects\\PositionDAO.cs",
+              "RelativeToolTip": "DataAccessObjects\\PositionDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T01:41:45.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AttendanceForm.xaml",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\EmployeeView\\AttendanceForm.xaml",
+              "RelativeDocumentMoniker": "WPFApp\\EmployeeView\\AttendanceForm.xaml",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\EmployeeView\\AttendanceForm.xaml",
+              "RelativeToolTip": "WPFApp\\EmployeeView\\AttendanceForm.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T16:52:07.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AttendanceForm.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\EmployeeView\\AttendanceForm.xaml.cs",
+              "RelativeDocumentMoniker": "WPFApp\\EmployeeView\\AttendanceForm.xaml.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\EmployeeView\\AttendanceForm.xaml.cs",
+              "RelativeToolTip": "WPFApp\\EmployeeView\\AttendanceForm.xaml.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAiwFAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T00:38:45.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EditProfileWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\EmployeeView\\EditProfileWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WPFApp\\EmployeeView\\EditProfileWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\EmployeeView\\EditProfileWindow.xaml.cs",
+              "RelativeToolTip": "WPFApp\\EmployeeView\\EditProfileWindow.xaml.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAwGwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T17:01:18.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LeaveRequestRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\Repositories\\LeaveRequestRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\LeaveRequestRepository.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\Repositories\\LeaveRequestRepository.cs",
+              "RelativeToolTip": "Repositories\\LeaveRequestRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAiwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T00:41:51.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ILeaveRequestRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\Repositories\\ILeaveRequestRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ILeaveRequestRepository.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\Repositories\\ILeaveRequestRepository.cs",
+              "RelativeToolTip": "Repositories\\ILeaveRequestRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T00:41:47.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DepartmentManagement.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\DepartmentManagement.xaml.cs",
+              "RelativeDocumentMoniker": "WPFApp\\AdminViews\\DepartmentManagement.xaml.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\DepartmentManagement.xaml.cs",
+              "RelativeToolTip": "WPFApp\\AdminViews\\DepartmentManagement.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T01:17:43.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LeaveRequestDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\DataAccessObjects\\LeaveRequestDAO.cs",
+              "RelativeDocumentMoniker": "DataAccessObjects\\LeaveRequestDAO.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\DataAccessObjects\\LeaveRequestDAO.cs",
+              "RelativeToolTip": "DataAccessObjects\\LeaveRequestDAO.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAqwFEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T00:41:40.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AttendanceView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\AttendanceView.xaml.cs",
+              "RelativeDocumentMoniker": "WPFApp\\AdminViews\\AttendanceView.xaml.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\AttendanceView.xaml.cs",
+              "RelativeToolTip": "WPFApp\\AdminViews\\AttendanceView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T01:17:40.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AdminDashboard.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\AdminDashboard.xaml.cs",
+              "RelativeDocumentMoniker": "WPFApp\\AdminViews\\AdminDashboard.xaml.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\AdminDashboard.xaml.cs",
+              "RelativeToolTip": "WPFApp\\AdminViews\\AdminDashboard.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T18:50:48.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "LoginScreen.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\LoginScreen.xaml.cs",
+              "RelativeDocumentMoniker": "WPFApp\\LoginScreen.xaml.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\LoginScreen.xaml.cs",
+              "RelativeToolTip": "WPFApp\\LoginScreen.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T01:12:05.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "EmployeeWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\EmployeeWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WPFApp\\AdminViews\\EmployeeWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\EmployeeWindow.xaml.cs",
+              "RelativeToolTip": "WPFApp\\AdminViews\\EmployeeWindow.xaml.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAowGoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T17:44:44.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "HomeEmployee.xaml",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\EmployeeView\\HomeEmployee.xaml",
+              "RelativeDocumentMoniker": "WPFApp\\EmployeeView\\HomeEmployee.xaml",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\EmployeeView\\HomeEmployee.xaml",
+              "RelativeToolTip": "WPFApp\\EmployeeView\\HomeEmployee.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T16:52:14.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "TakeAttendance.xaml",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\EmployeeView\\TakeAttendance.xaml",
+              "RelativeDocumentMoniker": "WPFApp\\EmployeeView\\TakeAttendance.xaml",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\EmployeeView\\TakeAttendance.xaml",
+              "RelativeToolTip": "WPFApp\\EmployeeView\\TakeAttendance.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T18:24:23.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AttendanceDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\DataAccessObjects\\AttendanceDAO.cs",
+              "RelativeDocumentMoniker": "DataAccessObjects\\AttendanceDAO.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\DataAccessObjects\\AttendanceDAO.cs",
+              "RelativeToolTip": "DataAccessObjects\\AttendanceDAO.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAuwEwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T18:30:18.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Attendance.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\BusinessObjects\\Attendance.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\Attendance.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\BusinessObjects\\Attendance.cs",
+              "RelativeToolTip": "BusinessObjects\\Attendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T18:48:02.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "EditProfileWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\EmployeeView\\EditProfileWindow.xaml",
+              "RelativeDocumentMoniker": "WPFApp\\EmployeeView\\EditProfileWindow.xaml",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\EmployeeView\\EditProfileWindow.xaml",
+              "RelativeToolTip": "WPFApp\\EmployeeView\\EditProfileWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T17:00:37.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "SalaryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\Repositories\\SalaryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\SalaryRepository.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\Repositories\\SalaryRepository.cs",
+              "RelativeToolTip": "Repositories\\SalaryRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T17:50:17.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "SalaryView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\SalaryView.xaml.cs",
+              "RelativeDocumentMoniker": "WPFApp\\AdminViews\\SalaryView.xaml.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\WPFApp\\AdminViews\\SalaryView.xaml.cs",
+              "RelativeToolTip": "WPFApp\\AdminViews\\SalaryView.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T17:50:33.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "EmployeeDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\DataAccessObjects\\EmployeeDAO.cs",
+              "RelativeDocumentMoniker": "DataAccessObjects\\EmployeeDAO.cs",
+              "ToolTip": "C:\\Users\\Hi\\Documents\\FPT\\PRN212\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\PRN212_G2_HRMS\\DataAccessObjects\\EmployeeDAO.cs",
+              "RelativeToolTip": "DataAccessObjects\\EmployeeDAO.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAswFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T17:09:23.391Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

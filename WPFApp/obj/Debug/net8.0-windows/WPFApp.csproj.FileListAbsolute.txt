@@ -1,0 +1,740 @@
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.csproj.AssemblyReference.cache
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\HeaderAdmin.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\HeaderEmployee.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AccountManagement.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AdminDashboard.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AttendanceView.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\DepartmentManagement.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\EmployeeWindow.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\LeaveRequestView.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\NotificationManagement.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\PositionManagement.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\SalaryView.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\AttendanceForm.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\NotificationWindow.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\TakeAttendance.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\HeaderAdmin.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\HeaderEmployee.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\LoginScreen.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\App.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp_MarkupCompile.cache
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp_MarkupCompile.lref
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.exe
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\appsettings.json
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.deps.json
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.runtimeconfig.json
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.pdb
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Humanizer.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\LiveCharts.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\LiveCharts.Wpf.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\BusinessObjects.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\DataAccessObjects.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Repositories.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\BusinessObjects.pdb
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\DataAccessObjects.pdb
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Repositories.pdb
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\HomeEmployee.g.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AccountManagement.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AdminDashboard.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AttendanceView.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\DepartmentManagement.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\EmployeeWindow.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\LeaveRequestView.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\NotificationManagement.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\PositionManagement.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\SalaryView.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\AttendanceForm.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\HomeEmployee.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\NotificationWindow.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\TakeAttendance.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\LoginScreen.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\MainWindow.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.g.resources
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.AssemblyInfoInputs.cache
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.AssemblyInfo.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.csproj.CoreCompileInputs.cache
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.sourcelink.json
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.csproj.Up2Date
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\refint\WPFApp.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.pdb
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.genruntimeconfig.cache
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\ref\WPFApp.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\EditProfileWindow.baml
+D:\PRN212\Project G2\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\EditProfileWindow.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.exe
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\appsettings.json
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.deps.json
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.runtimeconfig.json
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.pdb
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Humanizer.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\LiveCharts.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\LiveCharts.Wpf.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\BusinessObjects.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\DataAccessObjects.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Repositories.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\BusinessObjects.pdb
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\DataAccessObjects.pdb
+D:\PRN212\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Repositories.pdb
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.csproj.AssemblyReference.cache
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\EditProfileWindow.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\HeaderAdmin.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\HeaderEmployee.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AccountManagement.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AdminDashboard.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AttendanceView.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\DepartmentManagement.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\EmployeeWindow.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\LeaveRequestView.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\NotificationManagement.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\PositionManagement.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\SalaryView.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\AttendanceForm.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\EditProfileWindow.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\HomeEmployee.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\NotificationWindow.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\TakeAttendance.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\HeaderAdmin.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\HeaderEmployee.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\LoginScreen.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\App.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp_MarkupCompile.cache
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp_MarkupCompile.lref
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AccountManagement.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AdminDashboard.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AttendanceView.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\DepartmentManagement.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\EmployeeWindow.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\LeaveRequestView.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\NotificationManagement.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\PositionManagement.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\SalaryView.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\AttendanceForm.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\HomeEmployee.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\NotificationWindow.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\TakeAttendance.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\LoginScreen.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\MainWindow.baml
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.g.resources
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.AssemblyInfoInputs.cache
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.AssemblyInfo.cs
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.csproj.CoreCompileInputs.cache
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.sourcelink.json
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.csproj.Up2Date
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\refint\WPFApp.dll
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.pdb
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.genruntimeconfig.cache
+D:\PRN212\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\ref\WPFApp.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.csproj.AssemblyReference.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\EditProfileWindow.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\HeaderAdmin.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\HeaderEmployee.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AccountManagement.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AdminDashboard.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AttendanceView.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\DepartmentManagement.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\EmployeeWindow.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\LeaveRequestView.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\NotificationManagement.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\PositionManagement.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\SalaryView.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\AttendanceForm.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\EditProfileWindow.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\HomeEmployee.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\NotificationWindow.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\TakeAttendance.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\HeaderAdmin.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\HeaderEmployee.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\LoginScreen.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp_MarkupCompile.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp_MarkupCompile.lref
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\refint\WPFApp.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.exe
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\appsettings.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.deps.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.runtimeconfig.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\LiveCharts.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\LiveCharts.Wpf.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\BusinessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\DataAccessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Repositories.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\BusinessObjects.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\DataAccessObjects.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Repositories.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AccountManagement.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AdminDashboard.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AttendanceView.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\DepartmentManagement.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\EmployeeWindow.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\LeaveRequestView.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\NotificationManagement.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\PositionManagement.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\SalaryView.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\AttendanceForm.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\HomeEmployee.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\NotificationWindow.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\TakeAttendance.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\LoginScreen.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.g.resources
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.AssemblyInfoInputs.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.AssemblyInfo.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.csproj.CoreCompileInputs.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.sourcelink.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.csproj.Up2Date
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.genruntimeconfig.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\ref\WPFApp.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.exe
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\appsettings.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.deps.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.runtimeconfig.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\WPFApp.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\LiveCharts.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\LiveCharts.Wpf.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\BusinessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\DataAccessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Repositories.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\BusinessObjects.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\DataAccessObjects.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\bin\Debug\net8.0-windows\Repositories.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.csproj.AssemblyReference.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\EditProfileWindow.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\HeaderAdmin.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\HeaderEmployee.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AccountManagement.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AdminDashboard.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AttendanceView.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\DepartmentManagement.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\EmployeeWindow.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\LeaveRequestView.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\NotificationManagement.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\PositionManagement.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\SalaryView.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\AttendanceForm.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\EditProfileWindow.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\HomeEmployee.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\NotificationWindow.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\TakeAttendance.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\HeaderAdmin.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\HeaderEmployee.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\LoginScreen.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp_MarkupCompile.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp_MarkupCompile.lref
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AccountManagement.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AdminDashboard.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\AttendanceView.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\DepartmentManagement.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\EmployeeWindow.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\LeaveRequestView.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\NotificationManagement.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\PositionManagement.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\AdminViews\SalaryView.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\AttendanceForm.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\HomeEmployee.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\NotificationWindow.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\EmployeeView\TakeAttendance.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\LoginScreen.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.g.resources
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.AssemblyInfoInputs.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.AssemblyInfo.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.csproj.CoreCompileInputs.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.sourcelink.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.csproj.Up2Date
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\refint\WPFApp.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\WPFApp.genruntimeconfig.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\WPFApp\obj\Debug\net8.0-windows\ref\WPFApp.dll

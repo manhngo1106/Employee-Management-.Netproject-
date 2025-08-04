@@ -1,0 +1,60 @@
+D:\PRN212\Project G2\PRN212_G2_HRMS\BusinessObjects\bin\Debug\net8.0-windows\BusinessObjects.deps.json
+D:\PRN212\Project G2\PRN212_G2_HRMS\BusinessObjects\bin\Debug\net8.0-windows\BusinessObjects.runtimeconfig.json
+D:\PRN212\Project G2\PRN212_G2_HRMS\BusinessObjects\bin\Debug\net8.0-windows\BusinessObjects.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\BusinessObjects\bin\Debug\net8.0-windows\BusinessObjects.pdb
+D:\PRN212\Project G2\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.csproj.AssemblyReference.cache
+D:\PRN212\Project G2\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRN212\Project G2\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.AssemblyInfoInputs.cache
+D:\PRN212\Project G2\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.AssemblyInfo.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.csproj.CoreCompileInputs.cache
+D:\PRN212\Project G2\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.sourcelink.json
+D:\PRN212\Project G2\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\refint\BusinessObjects.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.pdb
+D:\PRN212\Project G2\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.genruntimeconfig.cache
+D:\PRN212\Project G2\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\ref\BusinessObjects.dll
+D:\PRN212\PRN212_G2_HRMS\BusinessObjects\bin\Debug\net8.0-windows\BusinessObjects.deps.json
+D:\PRN212\PRN212_G2_HRMS\BusinessObjects\bin\Debug\net8.0-windows\BusinessObjects.runtimeconfig.json
+D:\PRN212\PRN212_G2_HRMS\BusinessObjects\bin\Debug\net8.0-windows\BusinessObjects.dll
+D:\PRN212\PRN212_G2_HRMS\BusinessObjects\bin\Debug\net8.0-windows\BusinessObjects.pdb
+D:\PRN212\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.csproj.AssemblyReference.cache
+D:\PRN212\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRN212\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.AssemblyInfoInputs.cache
+D:\PRN212\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.AssemblyInfo.cs
+D:\PRN212\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.csproj.CoreCompileInputs.cache
+D:\PRN212\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.sourcelink.json
+D:\PRN212\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.dll
+D:\PRN212\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\refint\BusinessObjects.dll
+D:\PRN212\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.pdb
+D:\PRN212\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.genruntimeconfig.cache
+D:\PRN212\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\ref\BusinessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\bin\Debug\net8.0-windows\BusinessObjects.deps.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\bin\Debug\net8.0-windows\BusinessObjects.runtimeconfig.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\bin\Debug\net8.0-windows\BusinessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\bin\Debug\net8.0-windows\BusinessObjects.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.csproj.AssemblyReference.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.AssemblyInfoInputs.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.AssemblyInfo.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.csproj.CoreCompileInputs.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.sourcelink.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\refint\BusinessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.genruntimeconfig.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\ref\BusinessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\bin\Debug\net8.0-windows\BusinessObjects.deps.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\bin\Debug\net8.0-windows\BusinessObjects.runtimeconfig.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\bin\Debug\net8.0-windows\BusinessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\bin\Debug\net8.0-windows\BusinessObjects.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.csproj.AssemblyReference.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.AssemblyInfoInputs.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.AssemblyInfo.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.csproj.CoreCompileInputs.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.sourcelink.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\refint\BusinessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\BusinessObjects.genruntimeconfig.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\BusinessObjects\obj\Debug\net8.0-windows\ref\BusinessObjects.dll

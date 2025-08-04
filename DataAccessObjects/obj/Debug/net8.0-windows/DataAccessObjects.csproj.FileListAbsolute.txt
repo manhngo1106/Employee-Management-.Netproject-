@@ -1,0 +1,72 @@
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\DataAccessObjects.deps.json
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\DataAccessObjects.runtimeconfig.json
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\DataAccessObjects.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\DataAccessObjects.pdb
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\BusinessObjects.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\BusinessObjects.pdb
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.csproj.AssemblyReference.cache
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.AssemblyInfoInputs.cache
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.AssemblyInfo.cs
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.csproj.CoreCompileInputs.cache
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.sourcelink.json
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAcce.79975846.Up2Date
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\refint\DataAccessObjects.dll
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.pdb
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.genruntimeconfig.cache
+D:\PRN212\Project G2\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\ref\DataAccessObjects.dll
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\DataAccessObjects.deps.json
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\DataAccessObjects.runtimeconfig.json
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\DataAccessObjects.dll
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\DataAccessObjects.pdb
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\BusinessObjects.dll
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\BusinessObjects.pdb
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.csproj.AssemblyReference.cache
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.AssemblyInfoInputs.cache
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.AssemblyInfo.cs
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.csproj.CoreCompileInputs.cache
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.sourcelink.json
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAcce.79975846.Up2Date
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.dll
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\refint\DataAccessObjects.dll
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.pdb
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.genruntimeconfig.cache
+D:\PRN212\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\ref\DataAccessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\DataAccessObjects.deps.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\DataAccessObjects.runtimeconfig.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\DataAccessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\DataAccessObjects.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\BusinessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\BusinessObjects.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.csproj.AssemblyReference.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.AssemblyInfoInputs.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.AssemblyInfo.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.csproj.CoreCompileInputs.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.sourcelink.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAcce.79975846.Up2Date
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\refint\DataAccessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.genruntimeconfig.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\ref\DataAccessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\DataAccessObjects.deps.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\DataAccessObjects.runtimeconfig.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\DataAccessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\DataAccessObjects.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\BusinessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\bin\Debug\net8.0-windows\BusinessObjects.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.csproj.AssemblyReference.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.AssemblyInfoInputs.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.AssemblyInfo.cs
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.csproj.CoreCompileInputs.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.sourcelink.json
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAcce.79975846.Up2Date
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\refint\DataAccessObjects.dll
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.pdb
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\DataAccessObjects.genruntimeconfig.cache
+C:\Users\Hi\Documents\FPT\PRN212\PRN212_G2_HRMS\PRN212_G2_HRMS\PRN212_G2_HRMS\DataAccessObjects\obj\Debug\net8.0-windows\ref\DataAccessObjects.dll
