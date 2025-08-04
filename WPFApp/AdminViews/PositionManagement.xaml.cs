@@ -1,0 +1,125 @@
+﻿using BusinessObjects;
+using DataAccessObjects;
+using Repositories;
+using System;
+using System.Windows;
+using System.Windows.Controls;
+
+namespace WPFApp
+{
+    public partial class PositionManagement : Window
+    {
+        private readonly IPositionRepository _positionRepository;
+
+        public PositionManagement()
+        {
+            InitializeComponent();
+            var context = new FuhrmContext();
+            var positionDAO = new PositionDAO(context);
+            _positionRepository = new PositionRepository(positionDAO);
+            LoadPositions();
+        }
+
+        private void LoadPositions()
+        {
+            PositionDataGrid.ItemsSource = _positionRepository.GetPositions();
+        }
+
+        private void PositionDataGrid_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            if (PositionDataGrid.SelectedItem is Position selectedPosition)
+            {
+                DisplayPositionDetails(selectedPosition);
+            }
+        }
+
+        private void SaveChangesButton_Click(object sender, RoutedEventArgs e)
+        {
+            if (PositionDataGrid.SelectedItem is Position selectedPosition)
+            {
+                string newPositionName = PositionNameTextBox.Text.Trim();
+
+                // Kiểm tra nếu tên bị bỏ trống
+                if (string.IsNullOrEmpty(newPositionName))
+                {
+                    MessageBox.Show("Tên chức vụ không được để trống!", "Lỗi", MessageBoxButton.OK, MessageBoxImage.Warning);
+                    return;
+                }
+
+                // Kiểm tra nếu tên chức vụ đã tồn tại và không phải chính nó
+                if (_positionRepository.DoesPositionExist(newPositionName) && selectedPosition.PositionName != newPositionName)
+                {
+                    MessageBox.Show("Tên chức vụ đã tồn tại. Vui lòng chọn tên khác.", "Lỗi", MessageBoxButton.OK, MessageBoxImage.Error);
+                    return;
+                }
+
+                selectedPosition.PositionName = newPositionName;
+
+                try
+                {
+                    _positionRepository.UpdatePosition(selectedPosition);
+                    LoadPositions();
+                    MessageBox.Show("Thông tin chức vụ đã được lưu thành công!", "Thông báo", MessageBoxButton.OK, MessageBoxImage.Information);
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show($"Có lỗi xảy ra khi lưu thông tin: {ex.Message}", "Lỗi", MessageBoxButton.OK, MessageBoxImage.Error);
+                }
+            }
+            else
+            {
+                MessageBox.Show("Vui lòng chọn một chức vụ để lưu thông tin!", "Cảnh báo", MessageBoxButton.OK, MessageBoxImage.Warning);
+            }
+        }
+
+
+        private void RefreshButton_Click(object sender, RoutedEventArgs e)
+        {
+            PositionIdTextBox.Text = string.Empty;
+            PositionNameTextBox.Text = string.Empty;
+        }
+
+        private void AddPositionButton_Click(object sender, RoutedEventArgs e)
+        {
+            string newPositionName = PositionNameTextBox.Text.Trim();
+
+            // Kiểm tra nếu tên bị bỏ trống
+            if (string.IsNullOrEmpty(newPositionName))
+            {
+                MessageBox.Show("Tên chức vụ không được để trống!", "Lỗi", MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
+            }
+
+            // Kiểm tra nếu chức vụ đã tồn tại
+            if (_positionRepository.DoesPositionExist(newPositionName))
+            {
+                MessageBox.Show("Tên chức vụ đã tồn tại. Vui lòng chọn tên khác!", "Lỗi", MessageBoxButton.OK, MessageBoxImage.Error);
+                return;
+            }
+
+            var newPosition = new Position { PositionName = newPositionName };
+
+            try
+            {
+                _positionRepository.AddPosition(newPosition);
+                LoadPositions();
+                MessageBox.Show("Chức vụ mới đã được thêm thành công!", "Thông báo", MessageBoxButton.OK, MessageBoxImage.Information);
+
+                // Xóa input sau khi thêm thành công
+                PositionIdTextBox.Text = string.Empty;
+                PositionNameTextBox.Text = string.Empty;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Có lỗi xảy ra khi thêm chức vụ: {ex.Message}", "Lỗi", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+
+
+        private void DisplayPositionDetails(Position position)
+        {
+            PositionIdTextBox.Text = position.PositionId.ToString();
+            PositionNameTextBox.Text = position.PositionName;
+        }
+    }
+}
